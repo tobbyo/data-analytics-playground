@@ -1,0 +1,51 @@
+# ===========================
+# Power BI / Analytics Project
+# ===========================
+
+# Power BI auto-recovery files
+*.pbix.autosave
+
+# Power BI temp & cache folders
+**/Power BI Desktop Store/
+**/~$*.pbix
+
+# Excel temporary lock files
+~$*.xlsx
+~$*.xlsm
+
+# ===========================
+# OS files
+# ===========================
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+
+# ===========================
+# VS Code / IDE clutter
+# ===========================
+
+.vscode/
+*.code-workspace
+
+# JetBrains IDEs
+.idea/
+*.iml
+
+# ===========================
+# Python / notebook ready
+# (future-proofing)
+# ===========================
+
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# ===========================
+# Logs
+# ===========================
+
+*.log
