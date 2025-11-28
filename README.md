@@ -101,7 +101,7 @@ This page is designed as the **entry point** for exploring where funding is goin
 ---
 ### 2. Province Details (Drill-through Page)
 
-Drill-through target from the province bar chart.
+Drill-through target data from the province bar chart.
 
 **Drill-through field:**
 - `Province Clean` added to the Drill-through well
@@ -164,5 +164,5 @@ This project serves as:
 - Drill-through and interactive report design
 
 ### 🧪 A sandbox for experimenting with:
-- Open government data
+- Open government disclosure data
 - Analytics and reporting patterns
